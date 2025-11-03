@@ -1,0 +1,27 @@
+:root {
+  --vermelho-bordo: #800020;
+  --cinza-claro: #f2f2f2;
+  --cinza-escuro: #333333;
+}
+* {box-sizing: border-box; margin: 0; padding: 0; font-family: 'Arial', sans-serif;}
+body {background-color: var(--cinza-claro); color: var(--cinza-escuro);}
+header {background-color: var(--vermelho-bordo); color: white; padding: 20px; text-align: center; font-size: 2rem; font-weight: bold;}
+nav {display: flex; justify-content: center; background-color: #a0002b; padding: 10px;}
+nav a {color: white; text-decoration: none; margin: 0 15px; font-weight: bold;}
+nav a:hover {text-decoration: underline;}
+.hero {display: flex; justify-content: center; align-items: center; text-align: center; padding: 50px 20px;
+  background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover; background-position: center; color: white; min-height: 400px;}
+.hero h1 {font-size: 3rem; background-color: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px;}
+.simulador {max-width: 600px; margin: 50px auto; background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1);}
+.simulador h2 {color: var(--vermelho-bordo); margin-bottom: 20px; text-align: center;}
+.simulador label {display: block; margin-bottom: 5px; font-weight: bold;}
+.simulador input, .simulador select {width: 100%; padding: 10px; margin-bottom: 20px; border-radius: 5px; border: 1px solid #ccc; font-size: 1rem;}
+.simulador button {background-color: var(--vermelho-bordo); color: white; padding: 15px 20px; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; width: 100%;}
+.simulador button:hover {background-color: #a0002b;}
+.resultado {margin-top: 20px; font-size: 1.2rem; text-align: center; color: var(--cinza-escuro);}
+#sobre {padding: 50px; text-align: center;}
+.imagens-luxo {display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-top: 20px;}
+.imagens-luxo img {width: 300px; border-radius: 10px;}
+footer {background-color: var(--vermelho-bordo); color: white; text-align: center; padding: 20px; margin-top: 50px;}
+@media(max-width: 768px){.hero h1 {font-size: 2rem;} .imagens-luxo img {width: 80%;}}
